@@ -648,6 +648,7 @@ mark.note:hover::after {
 @media (min-width: 900px) {
   .side-col {
     align-self: stretch;
+    min-height: calc(100vh - 5rem);
     width: 180px;
     flex-shrink: 0;
     display: flex;
@@ -655,6 +656,7 @@ mark.note:hover::after {
     gap: 2rem;
     border-left: 2px solid var(--line);
     padding-left: 2rem;
+    margin-bottom: 2rem;
   }
   .player {
     display: flex;
