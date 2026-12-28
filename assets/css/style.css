@@ -149,7 +149,6 @@ nav.sidebar .nav-en {
     flex-direction: column;
     align-items: center;
     align-self: stretch;
-    min-height: calc(100vh - 5rem);
     border-bottom: none;
     border-right: 2px solid var(--line);
     padding: 0.5rem 2rem 0 0;
