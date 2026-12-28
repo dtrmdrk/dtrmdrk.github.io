@@ -149,6 +149,7 @@ nav.sidebar .nav-en {
     flex-direction: column;
     align-items: center;
     align-self: stretch;
+    min-height: calc(100vh - 5rem);
     border-bottom: none;
     border-right: 2px solid var(--line);
     padding: 0.5rem 2rem 0 0;
@@ -181,7 +182,7 @@ nav.sidebar .nav-en {
     color: var(--link);
   }
   nav.sidebar a[aria-current] .cap {
-    font-family: "Snell Roundhand", "Apple Chancery", "Lucida Calligraphy", "Viner Hand ITC", cursive;
+    font-family: "Snell Roundhand", "Apple Chancery", "Viner Hand ITC", cursive;
     font-size: 2.4rem;
     line-height: 0.9;
     margin-right: 0.15rem;
