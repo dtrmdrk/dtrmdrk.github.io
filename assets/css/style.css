@@ -182,7 +182,7 @@ nav.sidebar .nav-en {
     color: var(--link);
   }
   nav.sidebar a[aria-current] .cap {
-    font-family: "Snell Roundhand", "Apple Chancery", "Vivaldi", cursive;
+    font-family: "Snell Roundhand", "Apple Chancery", "Edwardian Script ITC", "Lucida Calligraphy", "Viner Hand ITC", cursive;
     font-size: 2.4rem;
     line-height: 0.9;
     margin-right: 0.15rem;
